@@ -103,3 +103,6 @@ when the time is up, and alternates with a ventilation hint if CO₂ goes above 
 ## License
 
 [MIT](LICENSE)
+
+You are free to use this project under the MIT license. If you build on it or use parts of it,
+I'd appreciate a short note – just [open an issue](../../issues) or send me a message on GitHub. 🙂
