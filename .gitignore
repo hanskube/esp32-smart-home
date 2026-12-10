@@ -1,0 +1,10 @@
+# Build
+.pio/
+.vscode/
+*.code-workspace
+# Secrets – never commit
+**/secrets.h
+# Local stuff
+*.log
+.DS_Store
+__pycache__/

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>de.hans.touchbruecke</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/Users/YOUR_USER/path/to/venv/bin/python</string>
+    <string>/Users/YOUR_USER/path/to/esp32-smart-home/mac/touch_bridge.py</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>MQTT_HOST</key><string>localhost</string>
+    <key>TOUCH_COMMAND_FILE</key><string>/Users/YOUR_USER/study-timer/commands.txt</string>
+  </dict>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>StandardOutPath</key><string>/tmp/touchbruecke.out</string>
+  <key>StandardErrorPath</key><string>/tmp/touchbruecke.err</string>
+</dict>
+</plist>
